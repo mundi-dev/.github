@@ -7,7 +7,7 @@
 
 **A tech company from Recife, Brazil, building Infomundi, Mundi Workspace and Mundi Pentest.**
 
-[What we build](#what-we-build) · [Source code](#source-code) · [Security](#security) · [Contact](#contact)
+[What we build](#what-we-build) · [Security](#security) · [Contact](#contact)
 
 </div>
 
@@ -21,13 +21,9 @@
 | **Mundi Workspace** | Sales, contracts, support, projects and operations under one login, on a dedicated instance at the customer's own domain, with no per-user pricing. | [mundi.dev.br/workspace](https://mundi.dev.br/workspace/) |
 | **Mundi Pentest** | Penetration testing of web apps, APIs, mobile, AI and networks. AI assists the testing, and a certified person approves every finding. Two reports and 90 days of retesting are included. | [mundi.dev.br/pentest](https://mundi.dev.br/pentest/) |
 
-## Source code
-
-Our repositories are private. The products are public at the addresses above, and each repository's own README covers setup and architecture for members of the organization.
-
 ## Security
 
-Report a vulnerability in Infomundi through the contacts in [infomundi.net/.well-known/security.txt](https://infomundi.net/.well-known/security.txt). For any other Mundi product, use the contact form at [mundi.dev.br](https://mundi.dev.br/#contato). Never report one in a public issue.
+Report a vulnerability in Infomundi through the contacts in [infomundi.net/.well-known/security.txt](https://infomundi.net/.well-known/security.txt). For any other Mundi product, use the contact form at [mundi.dev.br](https://mundi.dev.br/#contato).
 
 ## Contact
 
